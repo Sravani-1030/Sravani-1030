@@ -1,63 +1,94 @@
-# Sravani Gajula
+<div align="center">Hi, I'm Sravani Gajula 👋
+Design Verification Engineer | SystemVerilog • UVM • SVA • Formal Verification
+<p>
+  <a href="mailto:Sravani.gajula27@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">LinkedIn</a> •
+  <a href="https://github.com/YOUR-GITHUB-USERNAME">GitHub</a>
+</p></div>👩‍💻 About Me
+I'm a Design Verification Engineer with hands-on experience developing and executing verification environments for digital IP and subsystem blocks. My work focuses on building reusable SystemVerilog and UVM 1.2 testbenches, creating constrained-random stimulus, writing SystemVerilog Assertions (SVA), and using functional coverage to measure verification progress.
 
-**Design Verification Engineer** · Santa Clara, California
+I enjoy debugging RTL and simulation failures, investigating corner cases, and developing automation that makes regression execution and analysis more efficient.
+- 🔍 Verification focus: IP-level and subsystem verification
+- 🧪 Methodologies: UVM, constrained-random verification, coverage-driven verification, and formal property verification
+- 🔗 Protocols: AMBA AXI4-Lite, APB, and foundational AXI/AHB concepts
+- 🛠️ Automation: Python and Bash scripting for regression execution and result analysis
+- 📍 Location: Tracy, California, USA
+🧰 Technical Skills
+Area	Skills
+HDL & Verification Languages	SystemVerilog, Verilog, SystemVerilog Assertions (SVA)
+Verification Methodologies	UVM 1.2, constrained-random verification (CRV), coverage-driven verification (CDV), verification planning
+UVM Components	Agents, drivers, monitors, sequencers, sequences, scoreboards, predictors, factory, config_db, UVM RAL
+Formal Verification	SymbiYosys, Yosys, assertions, assumptions, cover properties, bounded model checking, induction, vacuity checks
+Protocols	AMBA AXI4-Lite, APB, AXI4, AHB
+Design Concepts	FIFOs, arbiters, FSMs, datapaths, handshake logic, CDC concepts
+EDA & Debug	Cadence Xcelium, Synopsys VCS, QuestaSim, GTKWave, EPWave
+Scripting & Automation	Python, Bash, Tcl (familiar)
+Development & CI	Linux, Git, Makefiles, Jenkins, TeamCity
+🚀 Featured Verification Projects
+1. AXI4-Lite Master/Slave Protocol Verification
+Tools: SystemVerilog · UVM 1.2 · SVA · Python
+- Developed a reusable UVM agent and scoreboard to verify all five AXI4-Lite channels.
+- Created constrained-random sequences to exercise back-pressure and randomized READY/VALID delays.
+- Wrote SVA properties for VALID/READY stability, response-channel ordering, and deadlock checks.
+- Added functional coverage for write strobes, response codes, and channel-handshake crosses.
+- Created a Python script to run multi-seed regressions, parse simulation logs, report pass/fail status, and merge coverage results.
+2. APB Slave Register Block Verification
+Tools: SystemVerilog · UVM 1.2 · UVM RAL
+- Built an APB verification agent with driver, monitor, and sequencer components.
+- Integrated a UVM register model with predictor and adapter.
+- Tested frontdoor and backdoor register access, reset values, and read/write policies.
+- Developed SVA checkers for PSEL/PENABLE sequencing, PREADY wait states, and PSLVERR responses.
+- Added functional coverage for address ranges, access types, wait states, and error responses.
+3. Synchronous FIFO Verification
+Tools: SystemVerilog · UVM 1.2 · Cadence Xcelium
+- Converted the design specification into a structured verification plan.
+- Built a UVM testbench containing test, environment, agent, sequencer, driver, monitor, and scoreboard components.
+- Implemented a queue-based reference model and self-checking scoreboard.
+- Wrote assertions for full/empty exclusivity, overflow/underflow, and reset behavior.
+- Executed 94 self-checks with zero errors and achieved 100% functional coverage using covergroups, crosses, and occupancy/transition bins.
+- Debugged RTL and testbench issues using simulation waveforms.
+4. Round-Robin Arbiter & Handshake Logic — Formal Verification
+Tools: SystemVerilog · SVA · SymbiYosys
+- Formally verified mutual exclusion, grant legality, and bounded starvation-freedom properties for a Round-Robin Arbiter.
+- Used assert, assume, and cover properties to describe and verify design behavior.
+- Checked non-vacuity using cover traces and compared bounded model checking with induction proofs.
+- Developed safety, legality, liveness, and correctness properties for ALU and valid/ready handshake logic.
+💼 Professional Experience
+Design Verification Engineer — Cirrus Logic
+September 2024 – Present | Tracy, California
+- Develop and maintain reusable UVM 1.2 verification components, including agents, drivers, monitors, scoreboards, and register models.
+- Create verification plans, directed tests, and constrained-random sequences based on architectural specifications.
+- Verify protocol handshakes, back-pressure scenarios, corner cases, and error-handling paths.
+- Write SVA properties for protocol compliance, deadlock prevention, and FIFO/handshake safety.
+- Analyze functional and code coverage, identify coverage gaps, and work toward verification sign-off targets.
+- Debug nightly regression failures by reviewing simulation logs and waveforms and distinguishing RTL defects from testbench issues.
+- Automate multi-seed regression execution, log parsing, and coverage report merging using Python and Bash.
+Graduate Student Assistant — QA & Defect Triage, Indiana State University (OIT)
+August 2023 – August 2024 | Terre Haute, Indiana
+- Reproduced, documented, and triaged more than 200 user-reported Canvas LMS issues per month.
+- Used SQL back-end checks to investigate data-layer defects, contributing to more than 10 system improvements.
+- Built a knowledge base of 50+ articles that reduced repeat support tickets by 35%.
+- Trained three team members on the issue-triage process.
+🎓 Education
+Master of Science in Computer Science
+Indiana State University, Terre Haute, Indiana | August 2022 – May 2024
+GPA: 3.4 / 4.0
 
-[LinkedIn](https://www.linkedin.com/in/sravani-atl) · [Email](mailto:sravani.gajula27@gmail.com) · [Design Verification projects](https://github.com/Sravani-1030/Design-Verification)
-
-ASIC verification engineer focused on pre-silicon functional verification, with a background in Electronics & Communication Engineering and an M.S. in Computer Science. I write the verification plan before the tests, and I enjoy debugging unexpected behavior down to its root cause. I also bring 3 years of software QA experience in test planning, failure debugging, and CI/CD automation.
-
-## Featured project
-
-### [Synchronous FIFO: UVM Verification Testbench](https://github.com/Sravani-1030/Design-Verification)
-
-*SystemVerilog · UVM 1.2 · SVA · Cadence Xcelium*
-
-| Functional coverage | Self-checks | Errors |
-|:---:|:---:|:---:|
-| **100%** | **94** | **0** |
-
-- Turned the design spec into a verification plan and built a complete UVM testbench (test, env, agent, sequencer, driver, monitor, scoreboard) for a parameterizable FIFO.
-- Wrote SystemVerilog Assertions for full/empty exclusivity, overflow/underflow, and reset behavior, with a reference-model scoreboard for self-checking.
-- Developed covergroups, crosses, and occupancy and transition bins, and drove coverage to closure.
-- Applied the same coverage-and-assertion methodology to ALU, arbiter, and handshake designs.
-
-## Technical skills
-
-| Area | Skills |
-|---|---|
-| **Verification** | SystemVerilog, UVM 1.2, Verilog, SVA, constrained-random stimulus, functional coverage and closure, reference models, verification planning |
-| **Digital design** | RTL reading, FSMs, FIFOs, sequential logic, computer architecture fundamentals |
-| **EDA and debug** | Cadence Xcelium, EDA Playground, waveform debugging (VCD / EPWave) |
-| **Scripting and automation** | Python, Bash, Linux, Git, TeamCity, Jenkins, C/C++ fundamentals |
-| **Software QA** | Playwright, Cypress, SQL, Kafka event validation |
-| **Familiar with** | AMBA protocols (AXI / AHB / APB), formal property checking, clock domain crossing |
-
-## Experience
-
-### Cirrus Logic: Design Verification Engineer 
-
-*Sep 2024 – Present · Santa Clara, CA*
-
-- Architected and maintained reusable UVM 1.2 verification components (agents, drivers, monitors, scoreboards, and RAL models) in
-SystemVerilog to verify IP-level digital blocks and standard AMBA bus interfaces against architectural specifications.
-- Developed verification plans, directed testcases, and constrained-random sequences to stress corner cases, protocol handshakes, back-
-pressure scenarios, and error-handling paths.
-- Authored SystemVerilog Assertions (SVA) for protocol compliance, deadlock prevention, and FIFO/handshake safety checks, catching
-RTL corner-case bugs early in simulation.
-- Triaged nightly regression failures in CI/CD pipelines, analyzing simulation logs and waveforms to isolate RTL design defects from
-testbench issues and collaborating closely with RTL designers to drive bug fixes to closure.
-- Defined and implemented functional coverage models (covergroups, coverpoints, and crosses), analyzing code and functional coverage
-holes to achieve 100% sign-off targets.
-- Automated multi-seed regression execution, log parsing, and coverage report merging using Python and Bash scripts, accelerating debug
-turnaround and regression throughput.
-### Indiana State University: Graduate Student Assistant, QA & Defect Triage
-
-*Aug 2023 – Aug 2024 · Office of Information Technology*
-
-- Reproduced, documented, and triaged 200+ user-reported Canvas LMS issues per month. SQL back-end checks surfaced defects that led to 10+ system improvements.
-- Built a knowledge base of 50+ articles that cut repeat tickets by 35%, and trained 3 team members on triage.
-
-## Education
-
-- **M.S. in Computer Science**, Indiana State University (GPA 3.4/4.0), Aug 2022 – May 2024
-- **B.Tech in Electronics & Communication Engineering**, Vignan's Lara Institute of Technology & Science, India, Jun 2018 – May 2022
+Bachelor of Technology in Electronics & Communication Engineering
+Vignan's Lara Institute of Technology, India | June 2018 – May 2022
+📜 Certification
+- Fundamentals of SystemVerilog — Namaste FPGA (Kumar Khandagle)
+📌 Areas of Interest
+- IP and subsystem-level design verification
+- Reusable UVM testbench architecture
+- Assertion-based verification and formal methods
+- Functional coverage planning and closure
+- AMBA protocol verification
+- Regression automation and debug efficiency
+🤝 Let's Connect
+I'm interested in connecting with verification engineers, RTL designers, and teams working on semiconductor design and verification.
+- Email: Sravani.gajula27@gmail.com
+- LinkedIn: Add your LinkedIn profile
+- GitHub: Add your GitHub profile
+<div align="center">⭐ Thanks for visiting my profile!
+</div>
