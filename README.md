@@ -2,7 +2,7 @@
 
 **Design Verification Engineer** · Tracy, California
 
-[LinkedIn](https://www.linkedin.com/in/sravani-atl) · [Email](mailto:sravanigajula012@gmail.com) · [Design Verification projects](https://github.com/Sravani-1030/Design-Verification)
+[LinkedIn](https://www.linkedin.com/in/sravani-atl) · [Email](mailto:sravani.gajula27@gmail.com) · [Design Verification projects](https://github.com/Sravani-1030/Design-Verification)
 
 ASIC verification engineer focused on pre-silicon functional verification, with a background in Electronics & Communication Engineering and an M.S. in Computer Science. I write the verification plan before the tests, and I enjoy debugging unexpected behavior down to its root cause. I also bring 3 years of software QA experience in test planning, failure debugging, and CI/CD automation.
 
