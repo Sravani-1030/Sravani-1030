@@ -1,6 +1,6 @@
 # Sravani Gajula
 
-**Design Verification Engineer** · Alpharetta, GA
+**Design Verification Engineer** · Tracy, California
 
 [LinkedIn](https://www.linkedin.com/in/sravani-atl) · [Email](mailto:sravanigajula012@gmail.com) · [Design Verification projects](https://github.com/Sravani-1030/Design-Verification)
 
