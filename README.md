@@ -34,7 +34,7 @@ ASIC verification engineer focused on pre-silicon functional verification, with 
 
 ## Experience
 
-### Morgan Stanley: Software Quality Assurance Engineer
+### Cirrus Logic: Design Verification Engineer 
 
 *Sep 2024 – Present · Santa Clara, CA*
 
