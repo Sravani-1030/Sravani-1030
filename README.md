@@ -6,7 +6,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sravani--1030-181717?style=for-the-badge&logo=github)](https://github.com/Sravani-1030)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Sravani.gajula27@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sravani-atl/)
 
 *Building confidence in RTL through reusable testbenches, assertions, coverage, and thoughtful debug.*
 
@@ -198,7 +198,7 @@ I'm interested in connecting with design verification engineers, RTL designers, 
 
 - 📧 **Email:** [Sravani.gajula27@gmail.com](mailto:Sravani.gajula27@gmail.com)
 - 💻 **GitHub:** [github.com/Sravani-1030](https://github.com/Sravani-1030)
-- 🔗 **LinkedIn:** Add your personal LinkedIn profile URL here
+- 🔗 **LinkedIn:** [Sravani Gajula](https://www.linkedin.com/in/sravani-atl/)
 
 <div align="center">
 
