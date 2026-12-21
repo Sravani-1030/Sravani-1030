@@ -1,6 +1,6 @@
 # Sravani Gajula
 
-**Design Verification Engineer** · Tracy, California
+**Design Verification Engineer** · Santa Clara, California
 
 [LinkedIn](https://www.linkedin.com/in/sravani-atl) · [Email](mailto:sravani.gajula27@gmail.com) · [Design Verification projects](https://github.com/Sravani-1030/Design-Verification)
 
@@ -36,13 +36,20 @@ ASIC verification engineer focused on pre-silicon functional verification, with 
 
 ### Morgan Stanley: Software Quality Assurance Engineer
 
-*Sep 2024 – Present · Alpharetta, GA*
+*Sep 2024 – Present · Santa Clara, CA*
 
-- Translate requirements into test plans, and design and run functional, regression, and end-to-end tests for branch and client web applications.
-- Debug failures to root cause, using SQL validation queries and Kafka event checks to find data-layer defects that UI-only tests miss.
-- Maintain regression automation in TeamCity CI/CD pipelines, and led the migration from Cypress to Playwright, improving suite stability.
-- Introduced AI-assisted test authoring with GitHub Copilot and MCP servers, with all generated code reviewed and validated before use.
-
+- Architected and maintained reusable UVM 1.2 verification components (agents, drivers, monitors, scoreboards, and RAL models) in
+SystemVerilog to verify IP-level digital blocks and standard AMBA bus interfaces against architectural specifications.
+- Developed verification plans, directed testcases, and constrained-random sequences to stress corner cases, protocol handshakes, back-
+pressure scenarios, and error-handling paths.
+- Authored SystemVerilog Assertions (SVA) for protocol compliance, deadlock prevention, and FIFO/handshake safety checks, catching
+RTL corner-case bugs early in simulation.
+- Triaged nightly regression failures in CI/CD pipelines, analyzing simulation logs and waveforms to isolate RTL design defects from
+testbench issues and collaborating closely with RTL designers to drive bug fixes to closure.
+- Defined and implemented functional coverage models (covergroups, coverpoints, and crosses), analyzing code and functional coverage
+holes to achieve 100% sign-off targets.
+- Automated multi-seed regression execution, log parsing, and coverage report merging using Python and Bash scripts, accelerating debug
+turnaround and regression throughput.
 ### Indiana State University: Graduate Student Assistant, QA & Defect Triage
 
 *Aug 2023 – Aug 2024 · Office of Information Technology*
