@@ -169,7 +169,7 @@ gantt
 
 ## 💼 Experience Snapshot
 
-**Design Verification Engineer · Circle Logic**  
+**Design Verification Engineer · Cirrus Logic**  
 `September 2024 – Present`
 
 - Develop and maintain reusable UVM 1.2 components including agents, drivers, monitors, scoreboards, and register models.
